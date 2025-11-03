@@ -49,7 +49,7 @@ And the training dataset (if you wish to retrain the model):
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://your-repo-url.git
+    git clone https://github.com/shashi232/Formal_detector.git
     cd Formal_detecter
     ```
 
